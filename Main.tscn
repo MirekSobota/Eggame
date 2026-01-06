@@ -1,0 +1,16 @@
+[gd_scene load_steps=5 format=3 uid="uid://vy3nr71u80p3"]
+
+[ext_resource type="PackedScene" uid="uid://bbocj4gjfogec" path="res://scenes/egg/Egg.tscn" id="1_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://d0e5kn1bc5hj8" path="res://scenes/player/Player.tscn" id="2_lquwl"]
+[ext_resource type="PackedScene" uid="uid://bk2ktwep3yb0o" path="res://scenes/hen/Hen.tscn" id="3_7mycd"]
+[ext_resource type="Script" uid="uid://dvpd8pqwiqf0m" path="res://scenes/hen/Hen.gd" id="4_272bh"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Egg" parent="." instance=ExtResource("1_1bvp3")]
+
+[node name="Player" parent="." instance=ExtResource("2_lquwl")]
+
+[node name="Hen" parent="." instance=ExtResource("3_7mycd")]
+script = ExtResource("4_272bh")
+egg_scene = ExtResource("1_1bvp3")

@@ -1,0 +1,100 @@
+[gd_scene load_steps=15 format=3 uid="uid://bk2ktwep3yb0o"]
+
+[ext_resource type="Script" uid="uid://dvpd8pqwiqf0m" path="res://scenes/hen/Hen.gd" id="1_lydgh"]
+[ext_resource type="Texture2D" uid="uid://bshp8y5sm87wb" path="res://assets/sprites/chicken.png" id="2_cf0bl"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qk52d"]
+atlas = ExtResource("2_cf0bl")
+region = Rect2(456, 0, 152, 102)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yx2m7"]
+atlas = ExtResource("2_cf0bl")
+region = Rect2(0, 204, 152, 102)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j84fh"]
+atlas = ExtResource("2_cf0bl")
+region = Rect2(152, 204, 152, 102)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g0ada"]
+atlas = ExtResource("2_cf0bl")
+region = Rect2(0, 0, 152, 102)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5367r"]
+atlas = ExtResource("2_cf0bl")
+region = Rect2(152, 0, 152, 102)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ujne2"]
+atlas = ExtResource("2_cf0bl")
+region = Rect2(304, 204, 152, 102)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_25nau"]
+atlas = ExtResource("2_cf0bl")
+region = Rect2(456, 204, 152, 102)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q86w5"]
+atlas = ExtResource("2_cf0bl")
+region = Rect2(456, 102, 152, 102)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7s45c"]
+atlas = ExtResource("2_cf0bl")
+region = Rect2(304, 102, 152, 102)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qwrpk"]
+atlas = ExtResource("2_cf0bl")
+region = Rect2(304, 306, 152, 102)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u2hpn"]
+atlas = ExtResource("2_cf0bl")
+region = Rect2(456, 306, 152, 102)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_24ktd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qk52d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yx2m7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j84fh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g0ada")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5367r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ujne2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_25nau")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q86w5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7s45c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qwrpk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u2hpn")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 5.0
+}]
+
+[node name="Hen" type="Node2D"]
+script = ExtResource("1_lydgh")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_24ktd")
+animation = &"walk"
+
+[node name="LayTimer" type="Timer" parent="."]
+wait_time = 2.5
+autostart = true
