@@ -5,6 +5,7 @@ extends Node2D
 @onready var stats_label: Label = $UI/StatsLabel
 
 func _ready() -> void:
+	Input.set_mouse_mode(Input.MOUSE_MODE_HIDDEN)
 	GameState.changed.connect(_on_state_changed)
 	_on_state_changed()
 
@@ -13,9 +14,9 @@ func _on_state_changed() -> void:
 	_refresh_ui()
 
 
-func _process(_delta: float) -> void:
-	if Input.is_action_just_pressed("open_shop"):
-		get_tree().change_scene_to_file("res://scenes/shop/Shop.tscn")
+#func _process(_delta: float) -> void:
+	#if Input.is_action_just_pressed("open_shop"):
+		#get_tree().change_scene_to_file("res://scenes/shop/Shop.tscn")
 
 func _spawn_hens() -> void:
 	# wyczyść

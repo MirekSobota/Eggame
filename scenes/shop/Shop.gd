@@ -6,8 +6,9 @@ extends Control
 @onready var back_btn: Button = $VBoxContainer/BackButton
 
 func _ready() -> void:
+	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 	GameState.changed.connect(_refresh)
-e	sell_btn.pressed.connect(_sell)
+	sell_btn.pressed.connect(_sell)
 	buy_btn.pressed.connect(_buy_hen)
 	back_btn.pressed.connect(_back)
 	_refresh()

@@ -26,6 +26,8 @@ collision_layer = 2
 script = ExtResource("1_1nd77")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+z_index = 20
+scale = Vector2(0.6, 0.6)
 sprite_frames = SubResource("SpriteFrames_nbs8a")
 animation = &"idle"
 

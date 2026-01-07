@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://efwjytcjy1ef" path="res://scenes/gameplay/Gameplay.gd" id="1_1l7o1"]
 [ext_resource type="PackedScene" uid="uid://d0e5kn1bc5hj8" path="res://scenes/player/Player.tscn" id="1_e2rtc"]
 [ext_resource type="PackedScene" uid="uid://bk2ktwep3yb0o" path="res://scenes/hen/Hen.tscn" id="2_ytj2m"]
-[ext_resource type="Texture2D" uid="uid://dgam2t5dewm6k" path="res://assets/sprites/farm_background.png" id="4_ytj2m"]
+[ext_resource type="Texture2D" uid="uid://h2okt40oqjwi" path="res://assets/sprites/background_NL_no_PowerfulEggs.png" id="4_ytj2m"]
 
 [node name="Gameplay" type="Node2D"]
 script = ExtResource("1_1l7o1")
