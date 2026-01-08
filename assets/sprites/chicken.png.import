@@ -2,7 +2,7 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bshp8y5sm87wb"
+uid="uid://dgakeg4ecwkcy"
 path="res://.godot/imported/chicken.png-59f7714ae4e7458c39776c690183085d.ctex"
 metadata={
 "vram_texture": false
@@ -25,7 +25,7 @@ compress/normal_map=0
 compress/channel_pack=0
 mipmaps/generate=false
 mipmaps/limit=-1
-roughness/mode=1
+roughness/mode=0
 roughness/src_normal=""
 process/channel_remap/red=0
 process/channel_remap/green=1
